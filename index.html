@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tesfaye Adugna — Software Engineer at Google</title>
+    <meta
+      name="description"
+      content="Software Engineer at Google in Warsaw building scalable infrastructure, reliability systems, and secure workload isolation. Former Head of Education at A2SV, Python Developer (Turing/OpenAI), and University of Michigan Research Intern."
+    />
+    <meta name="author" content="Tesfaye Adugna" />
+    <meta name="theme-color" content="#0B0D10" />
+    <link rel="canonical" href="https://tesfayeadugna.netlify.app/" />
+
+    <!-- Icons & Manifest -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tesfayeadugna.netlify.app/" />
+    <meta property="og:title" content="Tesfaye Adugna — Software Engineer at Google" />
+    <meta
+      property="og:description"
+      content="Software Engineer at Google in Warsaw building scalable infrastructure, reliability systems, and secure workload isolation. Former Head of Education at A2SV and University of Michigan Research Intern."
+    />
+    <meta property="og:image" content="https://tesfayeadugna.netlify.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@TesfishAdugna" />
+    <meta name="twitter:title" content="Tesfaye Adugna — Software Engineer at Google" />
+    <meta
+      name="twitter:description"
+      content="Software Engineer at Google in Warsaw building scalable infrastructure, reliability systems, and secure workload isolation."
+    />
+    <meta name="twitter:image" content="https://tesfayeadugna.netlify.app/og-image.png" />
+
+    <!-- Typography: Space Grotesk, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash on initial load -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var root = document.documentElement;
+          if (stored === "light") {
+            root.classList.remove("dark");
+          } else {
+            root.classList.add("dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Structured Data (Person) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Tesfaye Adugna",
+        "jobTitle": "Software Engineer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Google"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Addis Ababa University"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Warsaw",
+          "addressCountry": "Poland"
+        },
+        "url": "https://tesfayeadugna.netlify.app/",
+        "sameAs": [
+          "https://github.com/TesfayeAdugna",
+          "https://www.linkedin.com/in/tesfaye-adugna/",
+          "https://x.com/TesfishAdugna"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-canvas text-ink-primary font-sans antialiased selection:bg-accent/25 selection:text-ink-primary">
+    <!-- Hidden static form for Netlify Forms build-time detection -->
+    <form
+      name="contact"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="contact" />
+      <input type="text" name="bot-field" />
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <textarea name="message"></textarea>
+    </form>
+
+    <noscript>You need to enable JavaScript to view this portfolio.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
